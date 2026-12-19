@@ -1,0 +1,11 @@
+{
+  "description": "All the seesaw drivers",
+  "urls": [
+    ["seesaw_i2c.py", "seesaw_i2c.py"],
+    ["neokey1x4.py", "neokey1x4.py"],
+    ["neorotary4.py", "neorotary4.py"],
+    ["ano_encoder.py", "ano_encoder.py"],
+    ["rotary_encoder.py", "rotary_encoder.py"]
+  ],
+  "version": "1.0.0"
+}

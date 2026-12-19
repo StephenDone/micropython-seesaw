@@ -1,0 +1,8 @@
+{
+  "description": "Adafruit I2C Stemma QT Rotary Encoder with NeoPixel (product 4991)",
+  "urls": [
+    ["rotary_encoder.py", "rotary_encoder.py"],
+    ["seesaw_i2c.py", "seesaw_i2c.py"]
+  ],
+  "version": "1.0.0"
+}

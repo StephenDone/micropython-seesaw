@@ -1,0 +1,8 @@
+{
+  "description": "Adafruit ANO Rotary Navigation Encoder to I2C (product 5740)",
+  "urls": [
+    ["ano_encoder.py", "ano_encoder.py"],
+    ["seesaw_i2c.py", "seesaw_i2c.py"]
+  ],
+  "version": "1.0.0"
+}

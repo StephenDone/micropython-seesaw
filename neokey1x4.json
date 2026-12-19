@@ -1,0 +1,8 @@
+{
+  "description": "Adafruit NeoKey 1x4 (product 4980)",
+  "urls": [
+    ["neokey1x4.py", "neokey1x4.py"],
+    ["seesaw_i2c.py", "seesaw_i2c.py"]
+  ],
+  "version": "1.0.0"
+}

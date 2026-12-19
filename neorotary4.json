@@ -1,0 +1,8 @@
+{
+  "description": "Adafruit NeoRotary 4 / I2C Quad Rotary Encoder (product 5752)",
+  "urls": [
+    ["neorotary4.py", "neorotary4.py"],
+    ["seesaw_i2c.py", "seesaw_i2c.py"]
+  ],
+  "version": "1.0.0"
+}
